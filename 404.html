@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — route not found · Arsalan Bashir</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0e0f0c">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+<main class="nf" id="main">
+  <div class="wrap">
+    <p class="label label--signal">GET <span id="path">/this-page</span> → 404</p>
+    <p class="nf__code display" aria-hidden="true">404</p>
+    <h1 class="h2" style="margin-top:24px;max-width:18ch">This request didn’t reach a route. <em>Mine usually do.</em></h1>
+    <p class="lead" style="margin-top:20px">The page may have moved. Everything worth seeing is one click away.</p>
+    <p style="display:flex;flex-wrap:wrap;gap:12px;margin-top:36px">
+      <a class="btn" href="/">Back to the homepage</a>
+      <a class="btn btn--ghost" href="/#work">See the work</a>
+      <a class="btn btn--signal" href="/#contact">Hire me</a>
+    </p>
+  </div>
+</main>
+<script>document.getElementById('path').textContent = location.pathname;</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Private source material (content brief with internal notes, original photos)
+Content/
+
+# Local tooling
+.claude/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
