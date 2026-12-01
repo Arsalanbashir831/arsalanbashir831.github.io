@@ -489,6 +489,9 @@ body::after {
 .facts__row { display: grid; grid-template-columns: 160px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .facts__row dd { color: var(--paper-2); }
 
+.resume-cta { margin-top: 40px; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--ink-2); }
+.resume-cta__text { margin-top: 8px; color: var(--paper-2); max-width: 42ch; }
+
 /* ---------- services ---------- */
 .services__list { border-top: 1px solid var(--line); }
 .service { position: relative; border-bottom: 1px solid var(--line); }

@@ -4,13 +4,13 @@
 
 /* ---- 1. CONFIG: fill these in. Empty values hide the link everywhere. ---- */
 const CONFIG = {
-  email: "",          // e.g. "you@domain.com"  → mailto link + form fallback
+  email: "arsalanbashir831@gmail.com",   // mailto link + form fallback
   linkedin: "",       // full URL
-  github: "",         // full URL
+  github: "https://github.com/Arsalanbashir831",
   upwork: "",         // full profile URL
   fiverr: "",         // full profile URL
   whatsapp: "",       // digits with country code, e.g. "923001234567"
-  cv: "",             // e.g. "/assets/Arsalan-Bashir-CV.pdf"
+  cv: "/assets/Arsalan-Bashir-Resume.pdf",   // rebuild with resume/build.ps1
   formEndpoint: "",   // e.g. a Formspree endpoint "https://formspree.io/f/xxxx"
 };
 

@@ -41,6 +41,7 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" fill="none"/></symbol>
   <symbol id="i-ne" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.5" fill="none"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 16 16"><path d="M8 1v9M4 6.5 8 10.5l4-4M2 14h12" stroke="currentColor" stroke-width="1.5" fill="none"/></symbol>
   <symbol id="i-down" viewBox="0 0 16 16"><path d="M8 1v13M3 9l5 5 5-5" stroke="currentColor" stroke-width="1.5" fill="none"/></symbol>
 </svg>
 
@@ -59,6 +60,7 @@
         <li><a class="nav__link" href="#stack">Stack</a></li>
         <li><a class="nav__link" href="#contact">Contact</a></li>
       </ul>
+      <a class="btn btn--ghost btn--sm nav__resume" href="assets/Arsalan-Bashir-Resume.pdf" data-config="cv" download="Arsalan-Bashir-Resume.pdf" data-magnetic>Resume <svg class="btn__arrow" aria-hidden="true"><use href="#i-dl"/></svg></a>
       <a class="btn btn--signal btn--sm" href="#contact" data-magnetic>Hire me</a>
       <button class="btn btn--ghost btn--sm menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </nav>
@@ -74,7 +76,10 @@
     <li><a href="#stack"><span>05</span>Stack</a></li>
     <li><a href="#contact"><span>06</span>Contact</a></li>
   </ul>
-  <a class="btn btn--signal" href="#contact">Hire me <svg class="btn__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <p style="display:flex;flex-wrap:wrap;gap:12px">
+    <a class="btn btn--signal" href="#contact">Hire me <svg class="btn__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a class="btn btn--ghost" href="assets/Arsalan-Bashir-Resume.pdf" data-config="cv" download="Arsalan-Bashir-Resume.pdf">Download resume <svg class="btn__arrow" aria-hidden="true"><use href="#i-dl"/></svg></a>
+  </p>
 </div>
 
 <main id="main">
@@ -107,7 +112,7 @@
         <p class="hero__by label" data-intro>Arsalan Bashir · Full Stack Engineer · AI Integration</p>
         <div class="hero__ctas" data-intro>
           <a class="btn" href="#work" data-magnetic>View my work <svg class="btn__arrow" aria-hidden="true"><use href="#i-down"/></svg></a>
-          <a class="text-link" href="#" data-config="cv" download>Download CV</a>
+          <a class="btn btn--ghost" href="assets/Arsalan-Bashir-Resume.pdf" data-config="cv" download="Arsalan-Bashir-Resume.pdf" data-magnetic>Download resume <svg class="btn__arrow" aria-hidden="true"><use href="#i-dl"/></svg></a>
         </div>
       </div>
 
@@ -279,6 +284,13 @@
           <div class="facts__row"><dt class="label">Focus</dt><dd>ERP systems, AI SaaS, cross-platform mobile</dd></div>
           <div class="facts__row"><dt class="label">Clients in</dt><dd>5 countries: UK, US, Saudi Arabia, Romania, Pakistan</dd></div>
         </dl>
+        <div class="resume-cta" data-reveal>
+          <div>
+            <p class="label label--signal">Resume · PDF · 2 pages</p>
+            <p class="resume-cta__text">Everything on this site in two pages, for recruiters and hiring teams. ATS-friendly.</p>
+          </div>
+          <a class="btn btn--signal" href="assets/Arsalan-Bashir-Resume.pdf" data-config="cv" download="Arsalan-Bashir-Resume.pdf" data-magnetic>Download resume <svg class="btn__arrow" aria-hidden="true"><use href="#i-dl"/></svg></a>
+        </div>
       </div>
     </div>
   </section>
@@ -658,6 +670,7 @@
             <p class="muted" data-overlap>Overlaps with UK and EU business hours.</p>
           </div>
           <nav class="direct" aria-label="Direct links">
+            <a href="assets/Arsalan-Bashir-Resume.pdf" data-config="cv" download="Arsalan-Bashir-Resume.pdf">Resume (PDF) <svg aria-hidden="true"><use href="#i-dl"/></svg></a>
             <a href="#" data-config="email">Email <svg aria-hidden="true"><use href="#i-ne"/></svg></a>
             <a href="#" data-config="linkedin" target="_blank" rel="noopener">LinkedIn <svg aria-hidden="true"><use href="#i-ne"/></svg></a>
             <a href="#" data-config="github" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#i-ne"/></svg></a>
@@ -679,6 +692,7 @@
       <div class="footer__links">
         <a class="text-link" href="#" data-config="linkedin" target="_blank" rel="noopener">LinkedIn</a>
         <a class="text-link" href="#" data-config="github" target="_blank" rel="noopener">GitHub</a>
+        <a class="text-link" href="assets/Arsalan-Bashir-Resume.pdf" data-config="cv" download="Arsalan-Bashir-Resume.pdf">Resume (PDF)</a>
         <a class="text-link" href="#top" data-top>Back to top ↑</a>
       </div>
     </div>
